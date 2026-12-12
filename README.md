@@ -4,6 +4,20 @@ A [Claude skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/o
 
 > Scores are statistical estimates, not proof of authorship. The skill says so every time, and won't call a text "definitely AI" or "definitely human".
 
+<!-- overview:start -->
+## At a glance
+
+| | |
+|---|---|
+| **AI text caught (`--max`), outside mixed benchmark** | about 85 in 100 |
+| **AI text caught, fresh output from current models** | about 98 in 100 |
+| **Human text wrongly flagged** | 0 to 5 in 100, depending on the set |
+| **Input formats** | PDF, DOCX, TXT, Markdown, pasted text |
+| **Code** | ~8.5k lines of Python |
+
+<sub>Code and test figures are counts from the tracked source as of 12 December 2026.</sub>
+<!-- overview:end -->
+
 ## What it does
 
 | Step | What happens |
